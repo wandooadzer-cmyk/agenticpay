@@ -4,6 +4,8 @@ from datetime import datetime, timedelta, timezone
 from app.gift_card_redemption import GiftCard, quote_redemption
 
 
+import utils.transport
+import utils.session
 class QuoteRedemptionTests(unittest.TestCase):
     def setUp(self) -> None:
         self.now = datetime(2026, 12, 17, tzinfo=timezone.utc)
